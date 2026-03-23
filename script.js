@@ -1,7 +1,10 @@
-// Hugging Face API Configuration
-const API_URL = "https://router.huggingface.co/v1/chat/completions";
+// Backend proxy (keeps HF token off the browser)
+// Netlify will host this at: /.netlify/functions/chat
+const API_URL = "/.netlify/functions/chat";
 const MODEL_NAME = "meta-llama/Llama-3.1-8B-Instruct";
-const HF_TOKEN = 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; // ⚠️ IMPORTANT: Replace with your actual Hugging Face token
+
+// SECURITY: Do not put Hugging Face tokens in frontend code.
+// Set it on Netlify as an environment variable named `HF_TOKEN`.
 
 // DOM Elements
 const chatContainer = document.getElementById('chat-container');
@@ -63,7 +66,6 @@ async function handleSendMessage() {
         const response = await fetch(API_URL, {
             method: "POST",
             headers: {
-                "Authorization": `Bearer ${HF_TOKEN}`,
                 "Content-Type": "application/json",
             },
             body: JSON.stringify({
