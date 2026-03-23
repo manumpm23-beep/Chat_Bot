@@ -1,7 +1,7 @@
 // Hugging Face API Configuration
 const API_URL = "https://router.huggingface.co/v1/chat/completions";
 const MODEL_NAME = "meta-llama/Llama-3.1-8B-Instruct";
-const HF_TOKEN = "hf_YOUR_TOKEN_HERE"; // ⚠️ IMPORTANT: Replace with your actual Hugging Face token
+const HF_TOKEN = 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; // ⚠️ IMPORTANT: Replace with your actual Hugging Face token
 
 // DOM Elements
 const chatContainer = document.getElementById('chat-container');
