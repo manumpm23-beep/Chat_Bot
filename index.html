@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistral AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <div class="bot-info">
+                    <div class="bot-avatar">
+                        <i data-lucide="bot"></i>
+                    </div>
+                    <h1>🤖 AI Chatbot</h1>
+                </div>
+                <button id="clear-btn" title="Clear Chat">
+                    <i data-lucide="trash-2"></i>
+                </button>
+            </div>
+        </header>
+
+        <main id="chat-container">
+            <!-- Messages will appear here -->
+            <div class="message bot-message">
+                <div class="bubble">
+                    Hello! I'm your Mistral AI assistant. How can I help you today?
+                </div>
+            </div>
+        </main>
+
+        <div id="typing-indicator" class="hidden">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="typing-text">AI is thinking...</span>
+        </div>
+
+        <footer>
+            <div class="input-area">
+                <textarea id="user-input" placeholder="Type a message..." rows="1"></textarea>
+                <button id="send-btn">
+                    <i data-lucide="send"></i>
+                </button>
+            </div>
+            <p class="disclaimer">Powered by meta-llama/Llama-3.1-8B-Instruct</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
