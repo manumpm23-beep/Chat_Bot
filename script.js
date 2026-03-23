@@ -1,6 +1,6 @@
 // Backend proxy (keeps HF token off the browser)
-// Netlify will host this at: /.netlify/functions/chat
-const API_URL = "/.netlify/functions/chat";
+// Vercel will host this at: /api/chat
+const API_URL = "/api/chat";
 const MODEL_NAME = "meta-llama/Llama-3.1-8B-Instruct";
 
 // SECURITY: Do not put Hugging Face tokens in frontend code.
